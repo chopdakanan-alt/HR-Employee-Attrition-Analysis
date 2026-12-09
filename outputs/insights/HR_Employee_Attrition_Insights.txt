@@ -1,0 +1,55 @@
+
+HR EMPLOYEE ATTRITION ANALYSIS
+
+1. PROJECT OVERVIEW
+This project analyzes employee attrition using Python and the IBM HR Analytics
+Employee Attrition dataset. The objective is to identify patterns and factors
+associated with employees leaving the organization.
+
+2. DATASET SUMMARY
+Total Employees: 1470
+Employees Who Left: 237
+Employees Who Stayed: 1233
+Overall Attrition Rate: 16.12%
+
+3. KEY FINDINGS
+Department-wise Attrition:
+- Sales has the highest attrition rate at 20.63%.
+- Human Resources has an attrition rate of 19.05%.
+- Research and Development has the lowest rate at 13.84%.
+Age-wise Attrition:
+- Employees aged 18-25 have the highest attrition rate at 35.77%.
+- The 26-35 age group has a rate of 19.14%.
+- The 36-45 age group has the lowest rate at 9.19%.
+Gender-wise Attrition:
+- Male employee attrition rate: 17.01%.
+- Female employee attrition rate: 14.80%.
+Monthly Income:
+- Average income of employees who left: 4787.09.
+- Average income of employees who stayed: 6832.74.
+Overtime:
+- Employees working overtime have an attrition rate of 30.53%.
+- Employees not working overtime have an attrition rate of 10.44%.
+Job Satisfaction:
+- Satisfaction level 1 has an attrition rate of 22.84%.
+- Satisfaction level 4 has an attrition rate of 11.33%.
+Job Role:
+- Sales Representatives have the highest attrition rate at 39.76%.
+- Laboratory Technicians have a rate of 23.94%.
+- Research Directors have the lowest rate at 2.50%.
+Years at Company:
+- Employees with 0 years at the company have an attrition rate of 36.36%.
+- Employees with 1 year at the company have a rate of 34.50%.
+- Early-tenure employees show higher attrition among the common tenure groups.
+
+4. BUSINESS RECOMMENDATIONS
+- Improve onboarding and support for newly hired employees.
+- Review overtime policies and employee workloads.
+- Focus on employee engagement and job satisfaction.
+- Review compensation and career growth opportunities.
+- Develop targeted retention strategies for roles with higher attrition.
+
+5. CONCLUSION
+The analysis identifies several factors associated with employee attrition,
+including overtime, age group, job role, monthly income, job satisfaction,
+and years at the company.
